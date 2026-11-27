@@ -3,6 +3,7 @@ name = "calculator"
 version = "0.1.0"
 description = "A command-line calculator that can reuse the previous result."
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "Giorgia Di Matteo", email = "329090688+giorgiadimatteo@users.noreply.github.com" }
 ]
