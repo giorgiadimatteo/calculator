@@ -1,0 +1,22 @@
+[project]
+name = "calculator"
+version = "0.1.0"
+description = "A command-line calculator that can reuse the previous result."
+readme = "README.md"
+authors = [
+    { name = "Giorgia Di Matteo", email = "329090688+giorgiadimatteo@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+calculator = "calculator.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
